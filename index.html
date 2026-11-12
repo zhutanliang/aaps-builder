@@ -92,6 +92,7 @@
     <div class="lang"><button data-lang="en">EN</button> <button data-lang="sv">SV</button></div>
   </header>
   <p class="lead" data-i18n="lead"></p>
+  <div class="warnbox"><b data-i18n="resp.title"></b> <span data-i18n="resp.text"></span></div>
   <div class="box"><b data-i18n="already.title"></b> <span data-i18n="already.text"></span></div>
 
   <!-- Step 1: GitHub account + private repo -->
@@ -285,6 +286,8 @@
       notFound: 'Getting "Page not found" (404)? 1) Log in to github.com in THIS browser: GitHub shows 404 for private repositories when you are not logged in. 2) Check your username and repository name in step 1. 3) Or skip these links: open your repository on github.com (your profile picture → Your repositories) and use the buttons Add your key / Build AAPS / My builds on its front page. They always work.',
       userOk: '✓ GitHub user found.',
       userBad: '✗ No GitHub user with this name. Use your username (shown in your profile), not your e-mail.',
+      'resp.title': 'You build it, you are responsible.',
+      'resp.text': 'AAPS Builder only makes the steps easier. You start every build yourself, in your own private GitHub repository, with your own key, and you are responsible for the app you build and use. AAPS is open-source DIY software, not an approved medical device. Read the AAPS documentation before you use it.',
       'already.title': 'Already set up?',
       'already.text': 'Don’t start over and don’t create a new key. Open your repository on github.com (profile picture → Your repositories) → Actions → Build AAPS → Run workflow.',
       'bb.title': 'Built AAPS with Browser Build (your fork of AndroidAPS) before? Use that same key: then the new AAPS installs over your current one and keeps its settings.',
@@ -394,6 +397,8 @@
       notFound: 'Får du "Page not found" (404)? 1) Logga in på github.com i DEN HÄR webbläsaren: GitHub visar 404 för privata repon när du inte är inloggad. 2) Kontrollera användarnamn och reponamn i steg 1. 3) Eller hoppa över länkarna: öppna ditt repo på github.com (din profilbild → Your repositories) och använd knapparna Add your key / Build AAPS / My builds på dess förstasida. De fungerar alltid.',
       userOk: '✓ GitHub-användaren finns.',
       userBad: '✗ Ingen GitHub-användare med det namnet. Använd ditt användarnamn (syns i din profil), inte din e-post.',
+      'resp.title': 'Du bygger själv och är själv ansvarig.',
+      'resp.text': 'AAPS Builder gör bara stegen enklare. Du startar varje bygge själv, i ditt eget privata GitHub-repo, med din egen nyckel, och du ansvarar själv för appen du bygger och använder. AAPS är DIY-mjukvara med öppen källkod, inte en godkänd medicinteknisk produkt. Läs AAPS-dokumentationen innan du använder den.',
       'already.title': 'Redan klar med installationen?',
       'already.text': 'Börja inte om och skapa ingen ny nyckel. Öppna ditt repo på github.com (profilbild → Your repositories) → Actions → Build AAPS → Run workflow.',
       'bb.title': 'Har du byggt AAPS med Browser Build (din fork av AndroidAPS) tidigare? Använd samma nyckel: då installeras nya AAPS ovanpå den du har och behåller inställningarna.',
